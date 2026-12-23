@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : brca-kinase-redundancy
+# File        : engineering/audit.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Check source drift and export a metadata-only lineage inventory."""
 
 from __future__ import annotations

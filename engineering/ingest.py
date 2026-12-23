@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : brca-kinase-redundancy
+# File        : engineering/ingest.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Validate delimited datasets and atomically register them in SQLite.
 
 Only explicitly declared files are read. This module never infers that TCGA and

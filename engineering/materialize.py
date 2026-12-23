@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : brca-kinase-redundancy
+# File        : engineering/materialize.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Build the legacy Python pipeline's SQLite tables from validated datasets."""
 
 from __future__ import annotations

@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# ==============================================================================
+# Project     : brca-kinase-redundancy
+# File        : brca_pipeline_bootstrap_pcs.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
 
 """
 RTK-NRTK Redundancy Pipeline — BRCA + Bootstrap Statistics
