@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : brca-kinase-redundancy
+# File        : engineering/matrix_to_long.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Convert a gene-by-sample matrix to long CSV with explicit sample columns.
 
 This is for one row per gene. Peptide-level CPTAC input must first be
